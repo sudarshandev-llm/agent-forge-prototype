@@ -47,9 +47,10 @@ flowchart TB
 | :--- | :--- | :--- |
 | Monorepo Structure | `3 apps` (`web`, `api`, `worker`) + `4 packages` (`core`, `api`, `database`, `shared`) | Verified in workspace layout |
 | Bounded Agent Step Cap | `maxSteps = 10` (default), `p-retry = 2` | Hardcoded safety bound in `agent.ts` |
+| Live Web UI Paint & Transfer (`agent-forge.vercel.app`) | `4,940 ms` FCP, `5,128 ms` LCP, `3,250 ms` TTFB, `CLS: 0.0091` | Measured via headless Chromium (`6.3 KB` HTML + `357.9 KB` static transfer) |
 | ReAct Loop p95 Step Latency | `[TODO: ADD VERIFIED METRIC]` | Measure with live provider key against `Agent.run()` |
 | BullMQ Dispatch Throughput | `[TODO: ADD VERIFIED METRIC]` | Measure jobs/sec under local Redis + PostgreSQL |
-| Unit / E2E Test Pass Count | `[TODO: ADD VERIFIED METRIC]` | Local checkout lacks installed `turbo`/`vitest` binaries |
+| Unit / E2E Test Pass Count | `[TODO: ADD VERIFIED METRIC]` | Local `node_modules` lacks `@jridgewell/sourcemap-codec` & `@types/*` (`vitest`/`tsc` failed to resolve) |
 
 ---
 
