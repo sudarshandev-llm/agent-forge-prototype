@@ -45,7 +45,7 @@ flowchart TB
     CORE --> VEC[VectorMemory: Cosine Similarity]
 ```
 
-*(See [`ARCHITECTURE.md`](ARCHITECTURE.md) and [`docs/`](docs/) for deeper design notes.)*
+_(See [`ARCHITECTURE.md`](ARCHITECTURE.md) and [`docs/`](docs/) for deeper design notes.)_
 
 ## Getting Started
 
@@ -72,4 +72,4 @@ Created by Sudarshan Hadmode.
 
 ## License
 
-Licensed under the [MIT License](LICENSE). *(Copyright header currently says `AgentForge` — confirm holder in Phase 3.)*
+Licensed under the [MIT License](LICENSE). _(Copyright header currently says `AgentForge` — confirm holder in Phase 3.)_
