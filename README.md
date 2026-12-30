@@ -66,10 +66,6 @@ flowchart TB
    npm run test
    ```
 
-## What I Learned
-
-_To be added by Sudarshan Hadmode._
-
 ## Credits
 
 Created by Sudarshan Hadmode.
