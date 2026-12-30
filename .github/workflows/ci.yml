@@ -86,6 +86,8 @@ jobs:
         run: npm run build -w packages/shared
       - name: Generate Prisma client
         run: npx prisma generate --schema=apps/api/prisma/schema.prisma
+      - name: Ensure Rollup Linux optional binary (npm/cli#4828)
+        run: npm install --no-save @rollup/rollup-linux-x64-gnu
       - run: npm test
         env:
           DATABASE_URL: postgresql://postgres:postgres@localhost:5432/agentforge
